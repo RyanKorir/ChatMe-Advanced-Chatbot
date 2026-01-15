@@ -1,0 +1,8 @@
+{
+  "name": "ChatMe - Advanced Self-Learning AI",
+  "description": "A high-fidelity AI chatbot system with persistent long-term memory, real-time web search, and adaptive personality evolution.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
